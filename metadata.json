@@ -1,0 +1,6 @@
+{
+  "name": "BrainPlay",
+  "description": "Gamified educational Android app for students with spaced repetition, mistake notebook, timed mock exams, educational mini-games, Chibi avatar & virtual pet care, AI tutor, and admin question bank.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BrainPlay</string>
+    <string name="cd_app_logo">BrainPlay Mascot</string>
+    <string name="cd_hero_banner">BrainPlay Learning Banner</string>
+    <string name="cd_pet_avatar">Virtual Study Pet</string>
+    <string name="cd_chibi_avatar">Student Chibi Avatar</string>
+    <string name="cd_trophy_badge">Achievement Trophy</string>
+    <string name="cd_arena_showcase">BrainPlay Mini-Game Arena Showcase</string>
+</resources>
